@@ -7,8 +7,11 @@ The vibrant graphics, engaging gameplay, and nostalgic Donkey Kong theme create 
 The aim is not to get hit with a barrel!
 How much can you score?
 
+![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/80d8c003-95cd-4acc-a065-2c25997b9aeb)
+![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/b2b226ab-de1d-44e9-a4af-41c29821204a)
+![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/f9a32270-d4c8-49a4-88c0-f320c4d921e7)
+![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/2482d8ef-d6ba-431c-9b3a-c613c231b14f)
 
-++ images __
 
 
 IMPROVMENTS
