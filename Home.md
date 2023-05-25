@@ -13,6 +13,7 @@ How much can you score?
 ![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/2482d8ef-d6ba-431c-9b3a-c613c231b14f)
 
 FEATURES
+
 Player Movement: Allow the player character to move in all four directions (up, down, left, right) and the ability to move forward and backward within the game environment.
 
 Scoring System: Implement a scoring mechanism where bananas have different point values. The player earns points for collecting bananas based on their respective scores.
