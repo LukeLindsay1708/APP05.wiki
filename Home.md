@@ -12,6 +12,22 @@ How much can you score?
 ![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/f9a32270-d4c8-49a4-88c0-f320c4d921e7)
 ![image](https://github.com/LukeLindsay1708/APP05/assets/115123472/2482d8ef-d6ba-431c-9b3a-c613c231b14f)
 
+FEATURES
+Player Movement: Allow the player character to move in all four directions (up, down, left, right) and the ability to move forward and backward within the game environment.
+
+Scoring System: Implement a scoring mechanism where bananas have different point values. The player earns points for collecting bananas based on their respective scores.
+
+Random Barrels: Introduce random barrels in the game environment that move or roll towards the player character. The player must avoid colliding with barrels to stay alive.
+
+Random Banana Placement: Place bananas randomly throughout the game environment, creating a dynamic and changing experience for the player. The player needs to collect these bananas to increase their score.
+
+DK Interaction: Incorporate interactions between the player character and DK (Donkey Kong). When the player character collects bananas, DK should respond accordingly, either by showing animation or reacting to the collected bananas.
+
+Score Tracking: Keep track of the player's score throughout the game and display it on the screen. The score should increase whenever the player collects bananas with varying point values.
+
+Game Over Condition: Implement a game over condition when the player character collides with a barrel. This event should trigger an end screen, displaying the player's final score and giving them the option to restart the game.
+
+Sound Effects: Include sound effects throughout the game to enhance the player's experience. This can include background music, sound effects for banana collection, barrel movement, collision, and other relevant in-game actions.
 
 
 IMPROVMENTS
@@ -23,3 +39,4 @@ IMPROVMENTS
 3) Additionally, for future development, we could include a feature that allows us to store the scores that have been achieved and, similar to the snake concept, let players beat one another.
 
 4) One last development is a fix; on the odd occasion, we find that in some scenarios, the barrels get stuck in the corners and don't move from there. This is something that will need a classification fix.
+
